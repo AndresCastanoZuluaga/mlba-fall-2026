@@ -3708,6 +3708,7 @@ margin-right: 0; }
 The dataset has 1,070 store visits. Each one ends in Citrus Hill or Minute Maid.
 </p>
 </div>
+
 </section>
 <section class="slide level2">
 <h2>Where are we on the course roadmap?</h2>
@@ -3795,6 +3796,7 @@ Before we have dealt with problems where the outcome was a continuous variable, 
 This week the outcome is the brand on the visit, Citrus Hill or Minute Maid. We want the probability the visit bought Citrus Hill.
 </p>
 </div>
+
 </section>
 <section class="slide level2">
 <h2>What we will do</h2>
@@ -3815,6 +3817,7 @@ Estimating the probabilities for a given visit
 Assessing the Classification accuracy <span class="red">— make-up</span>
 </li>
 </ol>
+
 </section>
 <section class="slide level2">
 <h2>How is the brand coded?</h2>
@@ -3832,6 +3835,7 @@ Assessing the Classification accuracy <span class="red">— make-up</span>
 653 of 1,070 visits bought CH, 61 percent. The other 417 bought MM. CH is Y = 1.
 </p>
 </div>
+
 </section>
 <section class="slide level2">
 <h2>Codebook for the dataset?</h2>
@@ -3888,6 +3892,7 @@ Assessing the Classification accuracy <span class="red">— make-up</span>
 Two variables enter the prediction: LoyalCH, and PriceDiff, which is the MM price minus the CH price.
 </p>
 </div>
+
 </section>
 <section class="slide level2 section-start">
 <h2>Does loyalty separate the two brands?</h2>
@@ -3905,6 +3910,7 @@ Two variables enter the prediction: LoyalCH, and PriceDiff, which is the MM pric
 LoyalCH averages about 0.72 on CH visits and about 0.32 on MM visits.
 </p>
 </div>
+
 </section>
 <section class="slide level2">
 <h2>How does the CH share change across loyalty bins?</h2>
@@ -3922,6 +3928,7 @@ LoyalCH averages about 0.72 on CH visits and about 0.32 on MM visits.
 In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 0.77, and 0.96.
 </p>
 </div>
+
 </section>
 <section class="slide level2 section-start">
 <h2>The linear probability model</h2>
@@ -3944,6 +3951,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment">For prediction, it is weak. Nothing keeps <span class="math inline">b_0 + b_1 X</span> between 0 and 1, so a predicted probability can be below 0 or above 1.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>What is wrong with the linear probability model?</h2>
@@ -3965,6 +3973,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment"><strong>A predicted value can fall outside 0 and 1.</strong> Nothing bounds the line. The dashed lines mark 0 and 1, and the line crosses 1 at high LoyalCH.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>How far outside 0 and 1 does the linear probability model go?</h2>
@@ -3992,6 +4001,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment"><p>Suppose the store uses these values to decide which shoppers get a Minute Maid coupon. Why could a predicted value of 1.051 be a problem?</p></li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2 section-start">
 <h2>The linear probability model and logistic regression</h2>
@@ -4012,6 +4022,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment">The navy curve is logistic regression on the same loyalty. Every point on it is a probability of CH between 0 and 1.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Logistic regression puts a line on the log-odds of CH</h2>
@@ -4039,6 +4050,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <p><span class="math display">\log\left(\frac{p}{1-p}\right) = b_0 + 6.09 \times \text{LoyalCH}.</span></p></li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>What is the odds ratio of CH to MM?</h2>
@@ -4065,6 +4077,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <p><span class="math display">\frac{0.61}{0.39} \approx 1.56, \qquad \frac{1.56}{1+1.56} \approx 0.61.</span></p></li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>How does logistic regression give the probability of CH from loyalty?</h2>
@@ -4080,6 +4093,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment"><p><strong>The coefficient in log-odds.</strong> 6.09 is positive, so higher loyalty means a higher probability of CH. LoyalCH higher by 0.1 always raises the log-odds of CH by 6.09 × 0.1 ≈ 0.61.</p></li>
 <li class="fragment"><p><strong>The coefficient in probability.</strong> The same 0.1 does not add a fixed amount to the probability. The next slide shows why.</p></li>
 </ul>
+
 </section>
 <section class="slide level2">
 <h2>What does 0.1 more loyalty do to the probability of CH?</h2>
@@ -4128,6 +4142,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 </div>
 </div>
 </div></div>
+
 </section>
 <section class="slide level2 section-start">
 <h2>What does 0.1 more loyalty do to the odds?</h2>
@@ -4167,6 +4182,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <p><span class="math display">e^{6.09 \times \Delta}.</span></p></li>
 <li class="fragment"><p>The odds multiplier is the same for every shopper. The change in the probability is not.</p></li>
 </ul>
+
 </section>
 <section class="slide level2">
 <h2>Why does step A move the probability more than step B?</h2>
@@ -4191,6 +4207,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment"><p>At step B, p = 0.82 and the slope is about 0.90, or 0.90 points per 0.01. The same loyalty moves this shopper less.</p></li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>How do we read the LoyalCH coefficient of 6.09?</h2>
@@ -4235,6 +4252,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment">The probability is what a manager needs, but it depends on where the shopper starts. Its slope, 6.09 × p × (1 − p), is called the <strong>marginal effect</strong> of LoyalCH.</li>
 <li class="fragment">How to report it: “For a shopper at LoyalCH 0.3, 0.1 more loyalty raises the probability of CH by about 14 percentage points.”</li>
 </ul>
+
 </section>
 <section class="slide level2">
 <h2>Does the price gap differ between CH visits and MM visits?</h2>
@@ -4255,6 +4273,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment">It averages about 0.21 on CH visits and about 0.05 on MM visits.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>How do we fit both variables in R?</h2>
@@ -4275,6 +4294,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment"><strong>LoyalCH, <span class="math inline">6.40 &gt; 0</span> (0 to 1 scale).</strong> Holding PriceDiff fixed, <span class="math inline">+0.10</span> in LoyalCH adds <span class="math inline">6.40 \times 0.10 = 0.64</span> to the log-odds of CH, multiplies the odds of CH by <span class="math inline">e^{0.64} \approx 1.90</span> (<span class="math inline">+90\%</span>), and <strong>increases <span class="math inline">P(Y = 1)</span></strong>.</li>
 <li class="fragment"><strong>PriceDiff, <span class="math inline">2.86 &gt; 0</span> (dollars: <span class="math inline">\text{SalePriceMM} - \text{SalePriceCH}</span>).</strong> Holding LoyalCH fixed, a <span class="math inline">+\$0.10</span> (10-cent) wider price gap adds <span class="math inline">2.86 \times 0.10 \approx 0.29</span> to the log-odds of CH, multiplies the odds of CH by <span class="math inline">e^{0.286} \approx 1.33</span> (<span class="math inline">+33\%</span>), and <strong>increases <span class="math inline">P(Y = 1)</span></strong>.</li>
 </ul>
+
 </section>
 <section class="slide level2">
 <h2>What is the marginal effect for one shopper?</h2>
@@ -4330,6 +4350,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 <li class="fragment"><strong>LoyalCH:</strong> 0.10 more loyalty raises her probability of CH by about <strong>16 percentage points</strong>.</li>
 <li class="fragment"><strong>PriceDiff:</strong> MM costing $0.10 more raises it by about <strong>7.2 percentage points</strong>.</li>
 </ul>
+
 </section>
 <section class="slide level2">
 <h2>What is the average marginal effect (AME) across all shoppers?</h2>
@@ -4369,6 +4390,7 @@ In the five bins, the share of visits that bought CH is about 0.12, 0.28, 0.53, 
 </p>
 </div>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>When do we use the marginal effect and when the AME?</h2>
@@ -4409,6 +4431,7 @@ AME: a policy for everyone
 Deciding for one customer or segment: marginal effect at their <span class="math inline">p</span>. Deciding for everyone at once: the AME.
 </p>
 </div>
+
 </section>
 <section class="slide level2 section-start">
 <h2>Can we rank the variables by the size of their coefficients?</h2>
@@ -4442,6 +4465,7 @@ No. Each coefficient is the change in log-odds for <strong>one unit</strong> of
 <li class="fragment"><strong>Why both:</strong> a big coefficient on a variable that barely moves matters little. In cents, the gap’s <span class="math inline">b</span> is 0.0286 and its SD is 27, so <span class="math inline">b \times \text{SD}</span> does not change.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>How do we compare the variables on one scale?</h2>
@@ -4478,6 +4502,7 @@ odds    7.16      2.18</code></pre>
 <li class="fragment"><strong>Ranking:</strong> a typical move in loyalty matters more than a typical move in price.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Does the ranking hold for the probability and for the fit?</h2>
@@ -4515,6 +4540,7 @@ PriceDiff   920.57  80.22</code></pre>
 All three agree: loyalty first, price gap second, and both stay in the model.
 </p>
 </div>
+
 </section>
 <section class="slide level2 section-start">
 <h2>How do we score a new visit?</h2>
@@ -4547,6 +4573,7 @@ All three agree: loyalty first, price gap second, and both stay in the model.
 <li class="fragment"><strong>In R:</strong> <code>predict(..., type = &quot;response&quot;)</code> returns the same <strong>0.63</strong>.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Does a higher score always mean a higher probability?</h2>
@@ -4585,6 +4612,7 @@ All three agree: loyalty first, price gap second, and both stay in the model.
 <li class="fragment"><strong>The middle is mixed:</strong> to classify each visit as CH or MM we need a threshold. How often will we be wrong?</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Should we add more price variables?</h2>
@@ -4620,6 +4648,7 @@ All three agree: loyalty first, price gap second, and both stay in the model.
 <li class="fragment"><strong>Rule:</strong> keep a small set of variables that are not copies of each other (Session 4: selection and regularization).</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Checklist: is our logistic regression ready?</h2>
@@ -4638,6 +4667,7 @@ All three agree: loyalty first, price gap second, and both stay in the model.
 </p>
 </div>
 <style>.check-list li { list-style: none; margin-left: -1em; margin-bottom: 0.5em; font-size: 26px !important; line-height: 1.35; } .check-q .q-prompt { font-size: 26px !important; }</style>
+
 </section>
 <section class="slide level2 section-start">
 <h2>Assessing the classification accuracy</h2>
@@ -4681,6 +4711,7 @@ Every visit now has a probability of CH. A store needs a prediction: CH or MM. S
 Steps 1 to 4 use the 1,070 visits. Step 5 uses 321 visits held out from fitting.
 </p>
 </div>
+
 </section>
 <section class="slide level2 cm-theory">
 <h2>What is a confusion matrix?</h2>
@@ -4765,11 +4796,12 @@ Negative (MM)
 <strong>Each rate divides by a different group.</strong> Before you read a rate, ask: a share of which cases?
 </p>
 </div>
+
 </section>
 <section class="slide level2">
 <h2>How do we turn a probability into a predicted brand?</h2>
 <div class="formula">
-<p><span class="math display">\text{predict CH if } p &gt; c \iff \text{score} &gt; \ln\frac{c}{1-c} \qquad c = 0.5:\ \text{score} &gt; 0 \qquad c = 0.8:\ \text{score} &gt; \ln 4</span></p>
+<p><span class="math display">\text{predict CH if } p &gt; k \iff \text{score} &gt; \ln\frac{k}{1-k} \qquad k = 0.5:\ \text{score} &gt; 0 \qquad k = 0.8:\ \text{score} &gt; \ln 4</span></p>
 </div>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource r number-lines"><code class="sourceCode r"><span id="cb19-1"><a href></a>pred_05 <span class="ot">&lt;-</span> oj<span class="sc">$</span>p_hat <span class="sc">&gt;</span> <span class="fl">0.5</span>                  <span class="co"># TRUE = predict CH, FALSE = predict MM (threshold 0.5)</span></span>
@@ -4798,6 +4830,7 @@ Negative (MM)
 <li class="fragment"><strong>Where the errors are:</strong> the two brands overlap in the middle. A CH buyer left of the threshold is predicted MM. An MM buyer right of the threshold is predicted CH.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>What goes in the confusion matrix?</h2>
@@ -4832,6 +4865,7 @@ predicted  CH  MM
 <li class="fragment"><strong>True negative (TN), 319:</strong> predicted MM and bought MM.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>How accurate is the model at a threshold of 0.5?</h2>
@@ -4865,6 +4899,7 @@ predicted  CH  MM
 <li class="fragment"><strong>Caution:</strong> accuracy looks high whenever one class is common. If only 5% of visits bought MM, predicting CH for every visit is 95% accurate and finds no MM buyer. Always compare with this benchmark.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Which errors does the model make at a threshold of 0.5?</h2>
@@ -4901,6 +4936,7 @@ predicted  CH  MM
 <li class="fragment"><strong>Recall vs precision:</strong> recall asks how many CH buyers we found. Precision asks how many of our CH predictions were correct.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>What happens if we raise the threshold to 0.8?</h2>
@@ -4942,6 +4978,7 @@ threshold_0.8       0.662       0.933     0.939    0.767</code></pre>
 </p>
 </div>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>How does the ROC curve show every threshold at once?</h2>
@@ -4973,6 +5010,7 @@ The answer depends on what each error costs. Before choosing, look at every thre
 <li class="fragment"><strong>Your turn:</strong> Citrus Hill sends a loyalty coupon to every visit predicted CH. Which costs more, a coupon wasted on an MM buyer or a CH buyer we miss? Where on the curve should we be?</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Where on the curve should Citrus Hill be?</h2>
@@ -5091,11 +5129,12 @@ Teal dot: low on the curve. Teal line: lowest cost, $165.
 Lowest cost at <span class="math inline">k^* = \dfrac{c_{FP}}{c_{FP} + c_{FN}}</span>:   <span class="math inline">\color{#C41230}{\dfrac{0.5}{0.5 + 2} = 0.2}</span>   and   <span class="math inline">\color{#008F91}{\dfrac{2}{2 + 0.5} = 0.8}</span>, the two dashed lines.
 </p>
 </div>
+
 </section>
 <section class="slide level2">
 <h2>Which model gives the better curve?</h2>
 <p class="lede-sm">
-On the ROC graph we wer trying to choose a point on one curve. However, before that, which model gives the better curve? Compare our model with a model that uses PriceDiff only.
+On the ROC graph we were trying to choose a point on one curve. However, before that, which model gives the better curve? Compare our model with a model that uses PriceDiff only.
 </p>
 <style>.auc-bridge p { font-size: 19px; line-height: 1.38; margin: 0.25em 0 0.55em 0; } .auc-bridge .ours { color: var(--weaver); font-weight: 700; } .auc-bridge .pd { color: var(--iron); font-weight: 700; } .auc-take { border-left: 6px solid var(--weaver); background: var(--white); padding: 0.4em 0.7em; font-size: 20px !important; color: var(--weaver); margin-top: 0.5em; }</style>
 <div class="columns" style="display: flex; align-items: center;">
@@ -5150,6 +5189,7 @@ On the ROC graph we wer trying to choose a point on one curve. However, before t
 </p>
 </div>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>What does the AUC number mean?</h2>
@@ -5217,6 +5257,7 @@ Pick a random CH buyer and a random MM buyer. Does the CH buyer get the higher p
 </ul>
 </div>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Who should get the Citrus Hill coupon?</h2>
@@ -5253,6 +5294,7 @@ The brand manager has coupons for 10% of the visits and wants the coupons to go 
 <li class="fragment"><strong>HW3 Questions 11–13</strong> draw the same chart for taxi cancellations.</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2">
 <h2>Do these rates hold for visits the model has not seen?</h2>
@@ -5288,6 +5330,7 @@ The brand manager has coupons for 10% of the visits and wants the coupons to go 
 <li class="fragment"><strong>Report the test numbers.</strong> HW3 also holds out 30% (seed 46704).</li>
 </ul>
 </div></div>
+
 </section>
 <section class="slide level2 takeaways">
 <h2>Summary: metrics for classification models</h2>
@@ -5333,6 +5376,7 @@ A confusion matrix: one threshold; report it on a test set. The ROC curve and th
 </ul>
 </li>
 </ol>
+
 </section>
 <section class="slide level2">
 <h2>Can we predict which juice a shopper buys?</h2>
@@ -5345,6 +5389,7 @@ Yes. The model gives a probability for every visit, and we can now measure its a
 <li class="fragment"><strong>Accuracy:</strong> at a threshold of 0.5, correct on <strong>83%</strong> of visits, against <strong>61%</strong> for predicting CH for every visit. AUC about <strong>0.90</strong> on these visits and on visits the model has not seen.</li>
 <li class="fragment"><strong>Still to decide:</strong> which threshold to use. That depends on what each error costs: Wednesday’s lab and HW3 Questions 11–13.</li>
 </ul>
+
 
 </section>
     </div>
@@ -6502,6 +6547,7 @@ window.QuartoSupport = function () {
         // reveal.js plugins
         plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
 
+          RevealNotes,
           RevealSearch,
           RevealZoom
         ]
