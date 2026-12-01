@@ -3086,19 +3086,6 @@ The tools will change. What from this course would still show up in that intervi
 <p class="caption">
 Both questions are already on Canvas. 100–200 words was the post.
 </p>
-<aside class="notes">
-<p>Posted discussion, 4 Sep. FT piece on McKinsey scoring use of AI output. Not a methods dump. Then the assessor file.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Predicting house values</h2>
@@ -3108,19 +3095,6 @@ display:block!important;
 <li><p><strong>We start with:</strong> <code>LIVING.AREA</code> → living area, in square feet.</p></li>
 <li><p>Decision this hour: we need to predict prices for a <strong>new</strong> house that’s not in the file, which error do we believe the one on houses we already fitted, or the one on houses we held out?</p></li>
 </ul>
-<aside class="notes">
-<p>He put West Roxbury on this slide (2026-09-07 lock). TAX is in the codebook; do not explain the leak yet. Scatter is the next slide.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>Descriptive relationship: Assessed value against living area</h2>
@@ -3136,19 +3110,6 @@ display:block!important;
 </div>
 </div>
 </div>
-<aside class="notes">
-<p>Same job as session 02 “Motivating the relationship.” Line comes later, with MSE.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Variables in the dataset</h2>
@@ -3235,19 +3196,6 @@ Counts
 </tr>
 </tbody>
 </table>
-<aside class="notes">
-<p>TAX is in the table on purpose. Do not explain the leak yet. Description is “Property tax bill” only. Same two-column codebook as session 02.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Outline of today</h2>
@@ -3265,19 +3213,6 @@ Bias, variance, over/under fitting
 Validation set, cross-validation, and how we pick complexity
 </li>
 </ol>
-<aside class="notes">
-<p>Four lines. Leakage is in line 3. Do not name TAX here.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 dark-title" data-footer="false" data-background-color="#182C4B">
 <h2>Important concepts when evaluating model accuracy</h2>
@@ -3298,19 +3233,6 @@ Last week we judged the line with RSE in thousands of dollars. If a house is $20
 <li>Square so residuals do not cancel.</li>
 <li>Divide by <span class="math inline">n</span> so it is a average squared residual.</li>
 </ul>
-<aside class="notes">
-<p>ISLR 2.2.1. Question then formula, like least squares. RMSE and RSE next. Plot after that. Code last.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Different ways to approach accuracy: MSE, RMSE, and RSE</h2>
@@ -3329,19 +3251,6 @@ display:block!important;
 <li>RSE is in the units of <span class="math inline">Y</span>, like last week.</li>
 <li>MSE is the number we will split into train vs test.</li>
 </ul>
-<aside class="notes">
-<p>Session 02 already taught RSE. Do not re-teach it. The new object is MSE because it splits cleanly.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>Fitted line: assessed value on living area</h2>
@@ -3357,19 +3266,6 @@ display:block!important;
 <p class="caption">
 Living area (sq ft). The residual is the vertical miss.
 </p>
-<aside class="notes">
-<p>Session 02 “Fitted line: Sales on Price.” Vertical miss, then the numbers from lm.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>MSE in R</h2>
@@ -3384,19 +3280,6 @@ display:block!important;
 <li><p>A typical miss is about 54.3 thousand dollars.</p></li>
 <li><p>That is still an <strong>in-sample</strong> number: every house was used to fit the line. What about an out sample number?</p></li>
 </ul>
-<aside class="notes">
-<p>Short R card, session-02 lm slide. The in-sample trap is the bridge to train/test.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Measuring quality of fit II: training and test data</h2>
@@ -3408,19 +3291,6 @@ Headquarters fitted on every house and reported a small MSE. A house not in the 
 <li><strong>Test</strong> rows: never used to fit; used only to get a prediction.</li>
 <li>Is the MSE from testing data still useful predict observations in the testing data?</li>
 </ul>
-<aside class="notes">
-<p>Question first, like session 02. Formulas next. Split in R after that. Unpaid “no test set” is its own slide.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Training MSE and test MSE</h2>
@@ -3434,19 +3304,6 @@ display:block!important;
 <li><span class="math inline">\hat f</span> is fit on <strong>train only</strong>.</li>
 <li><span class="math inline">\mathrm{MSE}_{\mathrm{test}}</span> is the number we believe for a house we have not seen.</li>
 </ul>
-<aside class="notes">
-<p>Named pieces. Code is the next slide.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>A 50/50 split</h2>
@@ -3464,38 +3321,12 @@ display:block!important;
 <p><strong>Test</strong><br>2901 houses<br>get predictions (scores) here</p>
 </div>
 </div>
-<aside class="notes">
-<p>n_train = n_test = 2901. Do not resample later unless the slide says so.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Problem: How do you select a model without a test set?</h2>
 <p class="q-prompt">
 How do you select the best model if you do <strong>not</strong> have a test set?
 </p>
-<aside class="notes">
-<p>Leave unpaid. That is Section 2. Do not answer on the glass.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Training MSE and test MSE can tell different stories</h2>
@@ -3516,19 +3347,6 @@ If besides living area, we add lot size, baths, remodel, and then a pile of inte
 <li><p>pairwise: the + remodel columns, plus every two-way among the numeric ones</p></li>
 <li><p>what do you think?</p></li>
 </ul>
-<aside class="notes">
-<p>Nested predictors, never TAX. On 5,802 houses extra columns still help, including nested interactions. Overfit is the 80-house draw.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>Result: MSE as we add predictors (50/50 split)</h2>
@@ -3544,19 +3362,6 @@ display:block!important;
 <p class="caption">
 50/50 split, seed 467. Test MSE falls from 2,997 (living area) through + remodel (1,881) to nested pairwise (1,833). Extra columns still help at this <span class="math inline">n</span>.
 </p>
-<aside class="notes">
-<p>Honest. Nested pairwise includes GROSS.AREA and HALF.BATH. Do not invent a tick-up on 5,802 houses.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>Training with 80 houses: MSE as we add predictors</h2>
@@ -3575,19 +3380,6 @@ display:block!important;
 <p class="caption">
 Same columns, only 80 training houses. Pairwise hugs those 80 (train MSE 775) and misses the rest (test 5,079).
 </p>
-<aside class="notes">
-<p>Smaller training draw from this file, not a simulated curve. Flexibility relative to n.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>A second split</h2>
@@ -3606,19 +3398,6 @@ If I shuffle again, does test MSE still fall as we add columns?
 <p class="caption">
 Seed 468. Test MSE again falls through pairwise (1,809 vs + remodel 1,861). The overfit is not this split.
 </p>
-<aside class="notes">
-<p>Both 50/50 splits: extra nested columns still help. Overfit is the 80-house draw.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>The bias–variance trade-off: equation and intuition</h2>
@@ -3646,19 +3425,6 @@ E\bigl[(y_0 - \hat f(x_0))^2\bigr]
 </ul></li>
 <li><strong>Irreducible error</strong> <span class="math inline">\mathrm{Var}(\varepsilon)</span>: miss even with the true <span class="math inline">f</span>. A floor.</li>
 </ul>
-<aside class="notes">
-<p>ISLR (2.7), pp. 33–34. No Monte Carlo. Picture is the next two slides.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>This file on the bias–variance picture</h2>
@@ -3680,19 +3446,6 @@ On a picture of Var / Bias² / test MSE vs flexibility, where is a model too sim
 <p class="caption">
 This file, 50/50. Living area is too simple. Nested pairwise still helps. The too-flexible picture is 80 houses, not this split. We did not compute Var / Bias² from one split.
 </p>
-<aside class="notes">
-<p>Honest. Teaching decomposition is the next slide.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>Bias², variance, and test MSE</h2>
@@ -3708,19 +3461,6 @@ display:block!important;
 <p class="caption">
 Bias² falls, variance rises, test MSE is U-shaped.
 </p>
-<aside class="notes">
-<p>ISLR 2.11 family. No figure number. No fake Var/Bias from WestRoxbury.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Overfitting vs underfitting</h2>
@@ -3733,19 +3473,6 @@ Actual vs fitted on that small training file.
 <span id="cb3-3"><a href></a>m_ok <span class="ot">&lt;-</span> <span class="fu">lm</span>(TOTAL.VALUE <span class="sc">~</span> LIVING.AREA <span class="sc">+</span> LOT.SQFT <span class="sc">+</span> FULL.BATH <span class="sc">+</span> HALF.BATH <span class="sc">+</span></span>
 <span id="cb3-4"><a href></a>             FIREPLACE <span class="sc">+</span> REMODEL <span class="sc">+</span> FLOORS <span class="sc">+</span> GROSS.AREA, <span class="at">data =</span> tiny)</span></code></pre></div>
 </div>
-<aside class="notes">
-<p>Only over/under lecture. 80 houses from the full file, seed 467. Picture next: living area vs + remodel vs pairwise.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>Three fits on 80 houses</h2>
@@ -3764,19 +3491,6 @@ Which of these three would you trust for a house <strong>not</strong> in this pi
 <p class="caption">
 Fitted vs actual on the 80. Living area: high bias. Pairwise hugs the 80 (train MSE 775); on the other houses, test MSE is 5,079.
 </p>
-<aside class="notes">
-<p>Caption is the honesty. Then leakage: a small training error can be the wrong number, and a leak is a different failure.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Leakage: information you should’t have</h2>
@@ -3791,19 +3505,6 @@ Would you have the tax bill for a house you have <strong>not assessed yet</stron
 <li><p>A leakage is feature that carries information you would not have at the moment you must issue a prediction</p></li>
 <li><p><strong>Why using this could be problematic for a prediction model?</strong></p></li>
 </ul>
-<aside class="notes">
-<p>Posted leakage language. Plot next. Do not run the test-set numbers until the TAX worked-leak slides.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>TAX versus assessed value</h2>
@@ -3819,19 +3520,6 @@ display:block!important;
 <p class="caption">
 Assessed value ($000s). About $12.58 per $1,000 of assessed value.
 </p>
-<aside class="notes">
-<p>Straight line. Next: score TAX on the test houses. Leak ≠ overfit.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>TAX is a worked leak</h2>
@@ -3884,19 +3572,6 @@ Living area
 </tr>
 </tbody>
 </table>
-<aside class="notes">
-<p>Reuse seed-467 train/test. cor(TAX, TOTAL.VALUE) = 1. Plots next.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>TAX versus living area</h2>
@@ -3927,19 +3602,6 @@ display:block!important;
 <p class="caption">
 Left: TAX (dollars). Right: living area (sq ft). Leak looks good on <strong>test</strong> too. Do not put TAX in any later model.
 </p>
-<aside class="notes">
-<p>End of Section 1. A tiny test MSE is not a license if the column is a bill you would not have.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 dark-title" data-footer="false" data-background-color="#182C4B">
 <h2>Cross-validation</h2>
@@ -3955,19 +3617,6 @@ The error on houses we fitted is the wrong number to report, and one 50/50 split
 <li><strong>Assessment:</strong> how well will this predict a new house? (test error)</li>
 <li><strong>Selection:</strong> which model (proper level of flexibility)?</li>
 </ul>
-<aside class="notes">
-<p>Pays off the unpaid “no test set” question. No bootstrap. CV formulas arrive in a few slides. No ggplot schematic — session 02 would not put a toy tile plot here.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>The validation-set approach</h2>
@@ -3979,19 +3628,6 @@ We are going to reuse the training rows <strong>once</strong>. In what order do 
 \mathrm{MSE}_{\mathrm{val}} = \frac{1}{n_{\mathrm{val}}}\sum_{j \in \mathrm{val}}\bigl(y_j - \hat f_{\mathrm{train}}(x_j)\bigr)^2.
 </span></p>
 </div>
-<aside class="notes">
-<p>ISLR 5.1.1. Steps on the next slide. Code after that.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Shuffle, split, fit, score</h2>
@@ -4013,19 +3649,6 @@ display:block!important;
     <p style="margin:0; font-size:18px;">t.</p>
   </div>
 </div>
-<aside class="notes">
-<p>ISLR 5.1 family. No figure number. HTML boxes, not a MATLAB screenshot and not a ggplot toy.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Validation set on our data (and why we need more)</h2>
@@ -4041,19 +3664,6 @@ We reuse the rows <strong>once</strong>. If I shuffle again, do I pick the same 
 <ul>
 <li>First bars: the seed-467 split we already have. Second: <code>set.seed(468)</code> only.</li>
 </ul>
-<aside class="notes">
-<p>ISLR 5.2 family on a later slide. Reuse slide-8 split for seed 467.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>This file: two validation curves</h2>
@@ -4069,19 +3679,6 @@ display:block!important;
 <p class="caption">
 Both splits still fall through pairwise. Extra columns still help at <span class="math inline">n = 5{,}802</span>. The height moves a little with the shuffle.
 </p>
-<aside class="notes">
-<p>Honest. Book picture next, then the two limitations.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Limitations of the validation set</h2>
@@ -4092,19 +3689,6 @@ display:block!important;
 <li>Statistical methods tend to perfom worse when trained in fewer observations.</li>
 </ul></li>
 </ul>
-<aside class="notes">
-<p>ISLR 5.2 family. No figure number. Those two bullets are why we need CV.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Solution: Two kinds of cross-validation</h2>
@@ -4144,19 +3728,6 @@ Each block is the test set once. <span class="math inline">k = 5</span> or <span
 </p>
 </div>
 </div>
-<aside class="notes">
-<p>ISLR 5.3 and 5.4 family. Formulas next. No figure numbers.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>The two CV averages</h2>
@@ -4179,19 +3750,6 @@ CV_{(k)} = \frac{1}{k}\sum_{\ell=1}^{k} \mathrm{MSE}_{\ell}.
 <li>(+) Often gives more accurate estimates of the test error than LOOCV (more balance between bias and variance)</li>
 </ul></li>
 </ul>
-<aside class="notes">
-<p>Code on the next slides. This slide is only the objects.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>LOOCV on our data, including the OLS shortcut</h2>
@@ -4207,19 +3765,6 @@ CV_{(n)} = \frac{1}{n}\sum_{i=1}^{n}(y_i - \hat y_i^{(-i)})^2
 <ul>
 <li>For OLS. <span class="math inline">h_{ii}</span> is the <strong>leverage</strong> of house <span class="math inline">i</span>. One fit, not 5,802.</li>
 </ul>
-<aside class="notes">
-<p>Shortcut because n = 5802. Do not loop 5802 lms. hatvalues next.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>The OLS shortcut in R</h2>
@@ -4232,19 +3777,6 @@ display:block!important;
 <li><p><span class="math inline">CV_{(n)}</span> for the line in living area: 2,946.1.</p></li>
 <li><p>Almost no bias; training size is <span class="math inline">n-1</span>; no random split. Slow if you really refit <span class="math inline">n</span> times — the OLS shortcut fixes that. Can be a high-variance estimate of test error.</p></li>
 </ul>
-<aside class="notes">
-<p>Session 02 already named high-leverage points. Same h_ii.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>LOOCV versus one split</h2>
@@ -4260,19 +3792,6 @@ display:block!important;
 <p class="caption">
 Both still fall through pairwise. On 5,802 houses extra nested columns still help.
 </p>
-<aside class="notes">
-<p>Full file: extra nested columns still help. Overfit is the 80-house draw.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>k-fold on our data</h2>
@@ -4287,19 +3806,6 @@ CV_{(k)} = \frac{1}{k}\sum_{\ell=1}^{k} \mathrm{MSE}_{\ell}, \qquad k = 10.
 <ul>
 <li>LOOCV is this with <span class="math inline">k = n</span>. The loop is the next slide.</li>
 </ul>
-<aside class="notes">
-<p>Same seed 467 as the split, used here to assign folds. Do not put TAX in the formula.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>A 10-fold loop in R</h2>
@@ -4316,19 +3822,6 @@ display:block!important;
 <span id="cb7-10"><a href></a>  <span class="fu">mean</span>(mse)</span>
 <span id="cb7-11"><a href></a>}</span></code></pre></div>
 </div>
-<aside class="notes">
-<p>Base R. Wednesday will run a version of this. Plot next.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>10-fold CV versus LOOCV</h2>
@@ -4344,19 +3837,6 @@ display:block!important;
 <p class="caption">
 Same ranking. Cheaper than naive LOOCV. <span class="math inline">k = 5</span> or <span class="math inline">10</span> is the usual compromise.
 </p>
-<aside class="notes">
-<p>Honest. Next: which of the ten MSEs we take to the board.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>How the CV error is calculated</h2>
@@ -4375,19 +3855,6 @@ The loop just produced <strong>ten</strong> MSEs. Which of those ten do we take 
 <p class="caption">
 Folds 1–10 for the + remodel model. Each bar is houses we did not fit that round. The red line is the mean — the number we report (1,853.6).
 </p>
-<aside class="notes">
-<p>Reuse fold from the previous slide. Quadratic only. Do not resample. Did not re-echo the loop.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>How we find the right complexity</h2>
@@ -4408,19 +3875,6 @@ On 80 houses, training MSE picked pairwise and the houses we did not fit picked 
 <ul>
 <li>Later in the course the same rule picks <span class="math inline">\lambda</span>.</li>
 </ul>
-<aside class="notes">
-<p>E2E 48 only. No second overfit lecture. No lambda as a method this hour. Plot next.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 plot-clear">
 <h2>10-fold CV versus the model</h2>
@@ -4436,19 +3890,6 @@ display:block!important;
 <p class="caption">
 On 5,802 houses CV picks pairwise — extra columns still help. On 80 houses the test pick is + remodel; training MSE on those 80 picked pairwise.
 </p>
-<aside class="notes">
-<p>Close of Section 2. Then Before Wednesday.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 next-slide">
 <h2>Before Wednesday, and Homework 1</h2>
@@ -4469,19 +3910,6 @@ Believe the error on houses you did not fit, and do not use information you woul
     <p>The number you report is the test / CV number. TAX is a bill you would not have before you assess.</p>
   </div>
 </div>
-<aside class="notes">
-<p>Do not name the lab file. Do not publish this deck until he says.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2 dark-title" data-footer="false" data-background-color="#182C4B">
 <h2>Appendix</h2>
@@ -4494,55 +3922,16 @@ display:block!important;
 y_i - \hat y_i^{(-i)} = \frac{y_i - \hat y_i}{1 - h_{ii}}.
 </span></p>
 <p>Square, average, and you have <span class="math inline">CV_{(n)}</span> from <strong>one</strong> fit. That is why we did not loop 5,802 times.</p>
-<aside class="notes">
-<p>Appendix A1. Not the main hour. Keep leverage: same object as session 02 high-leverage points.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Posting a value is not adding a fireplace</h2>
 <p>The hour was about <strong>scoring a prediction</strong>. If the assessor posts <span class="math inline">\hat Y</span> for a house, that is not the same claim as “if we add a fireplace, assessed value rises by <span class="math inline">\hat\beta</span>.”</p>
 <p>Prediction is not acting. Week 8 owns the long version.</p>
-<aside class="notes">
-<p>Appendix A5. Optional spare. Prediction vs acting.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 </section>
 <section class="slide level2">
 <h2>Last week’s intervals were still in-sample</h2>
 <p>A confidence interval for <span class="math inline">\beta_1</span> and a prediction interval for a new <span class="math inline">Y</span> both use a model fit on the rows you already have.</p>
 <p>Unless you split, both numbers are about <strong>this</strong> file. Today’s test MSE is the number for a house you did not fit.</p>
-<aside class="notes">
-<p>Appendix A6. PI vs CI from session 02, tied to the split.</p>
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
 
 </section>
     </div>
